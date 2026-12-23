@@ -88,3 +88,8 @@ ro.build.release_type            u:object_r:exported_system_prop:s0
 ro.oplusupgrade.alpha.version    u:object_r:exported_system_prop:s0
 ro.separate.soft                 u:object_r:system_oplus_project_prop:s0
 ro.version.confidential          u:object_r:exported_system_prop:s0
+# cameraserver: camera "0" is the logical multi-camera for apps
+ro.camera.logical_remap.packages u:object_r:camera_config_prop:s0 exact string
+ro.camera.logical_remap.id       u:object_r:camera_config_prop:s0 exact string
+persist.sys.camera_logical_remap u:object_r:camera_logical_remap_prop:s0 exact bool
+persist.sys.camera_remap.        u:object_r:camera_logical_remap_prop:s0
