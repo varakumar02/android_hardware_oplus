@@ -1,4 +1,5 @@
 allow kernel vendor_file:file r_file_perms;
+allow kernel self:perf_event { open cpu };
 
 # CONFIG_DEVTMPFS (Droidspaces): kdevtmpfs mirrors every device node into the kernel's own
 # devtmpfs, where the folders and nodes are labeled device.
