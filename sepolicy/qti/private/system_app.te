@@ -9,3 +9,6 @@ allowxperm system_app apk_data_file:file ioctl INCFS_IOCTL_GET_FILLED_BLOCKS;
 # server attribute and its capability rules.
 typeattribute system_app halclientdomain;
 typeattribute system_app hal_telephony_client;
+
+# Settings reads the incremental filesystem properties when it starts.
+get_prop(system_app, incremental_prop)
