@@ -12,3 +12,6 @@ allow hal_power_default vendor_sysfs_msm_perf:dir { search read open getattr };
 allow hal_power_default vendor_sysfs_msm_perf:file { read open getattr write };
 
 hal_client_domain(hal_power_default, hal_thermal)
+
+# libprocessgroup reads the cgroup v2 controller list when the service applies task profiles.
+allow hal_power_default cgroup_v2:file r_file_perms;
