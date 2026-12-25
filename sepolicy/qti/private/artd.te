@@ -1,0 +1,2 @@
+# libprocessgroup reads the cgroup v2 controller list when artd starts art_exec.
+allow artd cgroup_v2:file r_file_perms;
