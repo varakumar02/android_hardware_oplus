@@ -12,3 +12,6 @@ typeattribute system_app hal_telephony_client;
 
 # Settings reads the incremental filesystem properties when it starts.
 get_prop(system_app, incremental_prop)
+
+# A system app reads the supported filesystem list.
+allow system_app proc_filesystems:file r_file_perms;
