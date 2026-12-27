@@ -1,0 +1,2 @@
+# Audio capture for Wi-Fi Display
+hal_client_domain(vendor_wifidisplayhalservice_qti, hal_audio)
